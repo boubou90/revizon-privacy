@@ -163,71 +163,145 @@
             h2 {
                 font-size: 1.5em;
             }
+
+            th, td {
+                padding: 8px 6px;
+                overflow-wrap: anywhere;
+                hyphens: auto;
+            }
+
+            a {
+                overflow-wrap: anywhere;
+            }
         }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>🎓 Politique de Confidentialité - RéviZON</h1>
-        <p class="date">Dernière mise à jour : 14 janvier 2026</p>
+        <p class="date">Dernière mise à jour : 11 décembre 2026</p>
 
         <h2>Introduction</h2>
         <p>
-            RéviZON ("nous", "notre" ou "l'application") est une application mobile éducative destinée aux élèves de 3ème en France.
+            RéviZON ("nous", "notre" ou "l'application") est une application mobile éducative destinée aux collégiens en France,
+            de la 6ème à la 3ème, et en particulier aux élèves qui préparent le Brevet.
             Nous nous engageons à protéger la confidentialité de nos utilisateurs.
         </p>
         <p>
-            Cette politique de confidentialité explique quelles informations nous collectons, comment nous les utilisons,
-            et vos droits concernant vos données personnelles.
+            Cette politique de confidentialité explique quelles informations nous collectons, pourquoi, avec qui elles sont partagées,
+            et quels sont vos droits sur vos données personnelles. Elle s'adresse aux élèves comme à leurs parents.
         </p>
+
+        <h3>Qui édite RéviZON ?</h3>
+        <p>
+            RéviZON est une application éditée à titre individuel par son développeur. Pour toute question sur cette politique
+            ou sur vos données, vous pouvez écrire à l'adresse de contact de l'application :
+            <a href="mailto:revizon.contact@gmail.com">revizon.contact@gmail.com</a>.
+        </p>
+
+        <div class="info-box">
+            <p><strong><span class="emoji">👪</span>Pour les parents :</strong> si votre enfant utilise RéviZON, vous pouvez nous contacter à tout moment
+            pour toute question sur ses données ou pour exercer ses droits (voir « Vos droits » et « Contact »).</p>
+        </div>
 
         <h2>Informations que nous collectons</h2>
 
-        <h3>1. Informations d'identification</h3>
-        <p>Lors de la création de votre compte, nous collectons :</p>
+        <h3>1. Informations du compte</h3>
+        <p>Lors de la création de ton compte, nous collectons :</p>
         <ul>
-            <li><strong>Adresse e-mail</strong> : Pour l'authentification et la récupération de compte</li>
-            <li><strong>Nom d'utilisateur</strong> : Pour personnaliser votre expérience</li>
-            <li><strong>Mot de passe</strong> : Stocké de manière sécurisée et chiffré via Supabase</li>
+            <li><strong>Adresse e-mail</strong> (obligatoire) : pour te connecter et récupérer ton compte</li>
+            <li><strong>Mot de passe</strong> (si tu crées un compte avec ton e-mail) : stocké de manière sécurisée et chiffrée via Supabase, nous ne le connaissons pas</li>
+            <li><strong>Connexion avec Google ou Apple</strong> (si tu choisis cette option) : nous recevons ton adresse e-mail et, selon ce que tu acceptes de partager, ton nom</li>
+            <li><strong>Prénom ou pseudo</strong> (obligatoire) : pour personnaliser ton expérience. Il est visible par les autres élèves (amis, classement)</li>
+            <li><strong>Identifiant utilisateur</strong> : un numéro technique attribué automatiquement à ton compte</li>
+            <li><strong>Classe</strong> (obligatoire, de la 6ème à la 3ème) : pour te proposer le bon programme</li>
+            <li><strong>Collège</strong> (facultatif)</li>
+            <li><strong>Avatar ou photo de profil</strong> (facultatif) : tu peux choisir un avatar ou ajouter une photo. L'appareil photo n'est utilisé que si tu décides de prendre une photo. Ta photo est visible par les autres élèves</li>
         </ul>
 
         <h3>2. Informations de progression</h3>
-        <p>Pour suivre votre apprentissage, nous collectons :</p>
+        <p>Pour suivre ton apprentissage, nous collectons :</p>
         <ul>
             <li>Leçons consultées et complétées</li>
             <li>Résultats des quiz et scores</li>
-            <li>Temps passé sur l'application</li>
-            <li>Badges et récompenses obtenus</li>
-            <li>Progression dans le programme scolaire</li>
+            <li>Sessions de révision (date et durée)</li>
+            <li>Défis quotidiens et leurs scores</li>
+            <li>Points d'expérience, niveau, série de jours, badges et récompenses obtenus</li>
+            <li>Tes objectifs, ton calendrier de révision et l'heure de tes rappels (les rappels sont des notifications créées sur ton téléphone)</li>
         </ul>
 
-        <h3>3. Informations de paiement</h3>
+        <h3>3. Amis et classement</h3>
+        <p>Si tu utilises les fonctions sociales :</p>
+        <ul>
+            <li>Les autres élèves peuvent te trouver par ton pseudo et voir ton <strong>pseudo</strong>, ton <strong>avatar ou ta photo</strong> et ta <strong>classe</strong></li>
+            <li>Dans le <strong>classement</strong>, les autres élèves voient aussi ta série de jours, ton nombre de leçons et de quiz terminés et tes badges</li>
+            <li>Nous enregistrons tes demandes d'ami, ta liste d'amis et les élèves que tu as bloqués</li>
+            <li>Il n'y a pas de messagerie entre élèves</li>
+        </ul>
+
+        <h3>4. Informations de paiement</h3>
         <div class="info-box">
             <p><strong><span class="emoji">🔒</span>Important :</strong> Les paiements sont traités par <strong>Apple App Store</strong> (iOS) ou <strong>Google Play Store</strong> (Android).
             Nous ne collectons <strong>JAMAIS</strong> directement vos informations bancaires.</p>
         </div>
+        <p>
+            RéviZON Premium est un <strong>achat unique</strong> (pas un abonnement). Pour vérifier ton accès Premium sur tous tes appareils,
+            nous utilisons <strong>RevenueCat</strong>, qui reçoit l'identifiant technique de ton compte et l'historique de ton achat
+            (produit, date, magasin). Nous enregistrons aussi sur nos serveurs si ton compte a accès à Premium.
+        </p>
 
-        <h3>4. Informations publicitaires (Version gratuite uniquement)</h3>
-        <p>Pour les utilisateurs de la version gratuite, nous utilisons <strong>Google AdMob</strong> qui collecte :</p>
+        <h3>5. Informations publicitaires (Version gratuite uniquement)</h3>
+        <p>Pour les utilisateurs de la version gratuite, nous affichons des publicités avec <strong>Google AdMob</strong> (Google Mobile Ads). Google peut collecter :</p>
         <ul>
-            <li><strong>Identifiant publicitaire</strong> (IDFA sur iOS, GAID sur Android)</li>
-            <li><strong>Adresse IP</strong> pour la géolocalisation générale</li>
-            <li><strong>Type d'appareil</strong> et version du système d'exploitation</li>
-            <li><strong>Interactions avec les publicités</strong> (affichages, clics)</li>
+            <li><strong>Adresse IP</strong>, qui permet de connaître la localisation approximative (pays, région), jamais ta position précise</li>
+            <li><strong>Type d'appareil</strong>, version du système d'exploitation et autres informations techniques</li>
+            <li><strong>Identifiants techniques</strong> liés à l'appareil ou à l'application, utilisés par le SDK de Google</li>
+            <li><strong>Interactions avec les publicités</strong> (affichages, clics, vidéos regardées)</li>
+            <li><strong>Données de diagnostic et de performance</strong> des publicités</li>
         </ul>
 
+        <p>Nous avons configuré les publicités pour protéger les jeunes utilisateurs :</p>
+        <ul>
+            <li>Nous demandons à Google des <strong>publicités non personnalisées</strong>, c'est-à-dire non basées sur ton profil ou ton comportement</li>
+            <li>Toutes nos demandes de publicité sont signalées à Google comme destinées à un <strong>public jeune</strong> (traitement destiné aux enfants et aux utilisateurs n'ayant pas l'âge du consentement)</li>
+            <li>Les publicités sont limitées au contenu adapté à <strong>tous les publics</strong></li>
+            <li>Sur iPhone, RéviZON ne demande <strong>pas</strong> l'autorisation de te suivre : l'identifiant publicitaire de ton iPhone (IDFA) ne nous est donc pas accessible. Sur Android, l'application n'a pas l'autorisation d'accéder à l'identifiant publicitaire</li>
+            <li>Nous utilisons <strong>Google UMP</strong> (User Messaging Platform) pour gérer les choix de confidentialité liés aux publicités. Comme nos utilisateurs sont signalés comme n'ayant pas l'âge du consentement, aucun formulaire de consentement publicitaire ne leur est présenté</li>
+        </ul>
+
+        <p><strong>Vidéos récompensées :</strong> dans la version gratuite, tu peux choisir de regarder une vidéo pour obtenir une récompense
+        (par exemple une seconde chance au défi quotidien ou l'ouverture d'une leçon Premium pendant 24 heures). Dans ce cas :</p>
+        <ul>
+            <li>nous transmettons à Google l'<strong>identifiant technique de ton compte</strong> et un <strong>numéro de demande</strong>, pour que Google confirme directement à nos serveurs que la vidéo a bien été regardée (jamais ton e-mail ni ton nom)</li>
+            <li>nous enregistrons la récompense : son type, sa date, la référence de la vidéo et le numéro de transaction fourni par Google</li>
+        </ul>
+
+        <p><strong>Signaler une publicité :</strong> si tu signales une publicité depuis l'application, nous enregistrons le format de la publicité, le motif,
+        ton commentaire (facultatif), la plateforme et la version de l'application.</p>
+
         <div class="highlight">
-            <p><strong><span class="emoji">⭐</span>Note importante :</strong> Les utilisateurs Premium ne voient aucune publicité et ces données ne sont pas collectées pour eux.</p>
+            <p><strong><span class="emoji">⭐</span>Note importante :</strong> Les utilisateurs Premium ne voient aucune publicité : le service publicitaire de Google n'est pas démarré pour leur compte, et ces données publicitaires ne sont pas collectées pour eux.</p>
         </div>
+
+        <h3>6. Analyse et diagnostics</h3>
+        <p>Pour comprendre comment l'application est utilisée et corriger les problèmes, nous utilisons :</p>
+        <ul>
+            <li><strong>Firebase Analytics</strong> (Google) : des événements d'utilisation (écrans ouverts, début et fin d'une leçon ou d'un quiz avec la matière et le score, visites de l'écran Premium et étapes de l'achat), avec un identifiant technique de l'installation de l'application et des informations sur l'appareil.
+                Sur iPhone, nous ne transmettons <strong>pas</strong> l'identifiant de ton compte à Firebase, et la collecte de l'identifiant de l'appareil (IDFV) est désactivée. Sur Android, l'identifiant technique de ton compte est transmis à Firebase</li>
+            <li><strong>Sentry</strong> : des rapports d'erreurs et de plantages (message d'erreur, version de l'application, modèle et système de l'appareil). Les informations personnelles sont retirées avant l'envoi et le nom de l'appareil n'est pas transmis. Nous n'utilisons ni l'enregistrement des sessions, ni la mesure des performances de Sentry</li>
+        </ul>
 
         <h2>Comment nous utilisons vos informations</h2>
 
         <h3>Pour fournir nos services</h3>
         <ul>
-            <li>Créer et gérer votre compte utilisateur</li>
-            <li>Sauvegarder votre progression et vos résultats</li>
-            <li>Personnaliser votre expérience d'apprentissage</li>
-            <li>Synchroniser vos données entre appareils</li>
+            <li>Créer et gérer ton compte</li>
+            <li>Sauvegarder ta progression et tes résultats</li>
+            <li>Personnaliser ton expérience d'apprentissage (classe, objectifs, révisions)</li>
+            <li>Synchroniser tes données entre tes appareils</li>
+            <li>Faire fonctionner les amis et le classement</li>
+            <li>Vérifier ton accès Premium</li>
+            <li>Attribuer les récompenses des vidéos que tu as choisi de regarder</li>
         </ul>
 
         <h3>Pour améliorer l'application</h3>
@@ -240,8 +314,8 @@
 
         <h3>Pour les utilisateurs gratuits uniquement</h3>
         <ul>
-            <li>Afficher des publicités pertinentes via Google AdMob</li>
-            <li>Mesurer l'efficacité des publicités</li>
+            <li>Afficher des publicités non personnalisées via Google AdMob</li>
+            <li>Mesurer l'affichage des publicités</li>
             <li>Générer des revenus pour maintenir l'application gratuite</li>
         </ul>
 
@@ -260,18 +334,38 @@
             <tbody>
                 <tr>
                     <td><strong>Supabase</strong></td>
-                    <td>Hébergement et authentification</td>
-                    <td>E-mail, nom d'utilisateur, progression</td>
+                    <td>Hébergement de la base de données, authentification et stockage des photos</td>
+                    <td>Données du compte, photo de profil, progression, amis, statut Premium, récompenses</td>
                 </tr>
                 <tr>
-                    <td><strong>Google AdMob</strong></td>
-                    <td>Publicités (gratuit uniquement)</td>
-                    <td>Identifiant publicitaire, adresse IP</td>
+                    <td><strong>Google AdMob et UMP</strong></td>
+                    <td>Publicités et choix de confidentialité (gratuit uniquement)</td>
+                    <td>Adresse IP, informations techniques, identifiants techniques, interactions avec les publicités ; pour les vidéos récompensées : identifiant technique du compte</td>
                 </tr>
                 <tr>
-                    <td><strong>Apple/Google Store</strong></td>
-                    <td>Traitement des paiements</td>
-                    <td>Informations de transaction</td>
+                    <td><strong>Firebase Analytics</strong> (Google)</td>
+                    <td>Statistiques d'utilisation</td>
+                    <td>Événements d'utilisation, informations sur l'appareil ; identifiant du compte sur Android uniquement</td>
+                </tr>
+                <tr>
+                    <td><strong>Sentry</strong></td>
+                    <td>Rapports d'erreurs et de plantages</td>
+                    <td>Informations techniques sur l'erreur et l'appareil</td>
+                </tr>
+                <tr>
+                    <td><strong>RevenueCat</strong></td>
+                    <td>Vérification de l'achat Premium</td>
+                    <td>Identifiant technique du compte, historique d'achat</td>
+                </tr>
+                <tr>
+                    <td><strong>Apple</strong></td>
+                    <td>Paiement (iOS) et « Se connecter avec Apple »</td>
+                    <td>Informations de transaction ; e-mail et nom si tu utilises la connexion Apple</td>
+                </tr>
+                <tr>
+                    <td><strong>Google</strong></td>
+                    <td>Paiement (Android) et « Se connecter avec Google »</td>
+                    <td>Informations de transaction ; e-mail et nom si tu utilises la connexion Google</td>
                 </tr>
             </tbody>
         </table>
@@ -283,23 +377,36 @@
 
         <h2>Publicités et suivi</h2>
 
-        <h3>Désactiver les publicités personnalisées</h3>
+        <p>
+            RéviZON ne demande pas l'autorisation de te suivre à travers les applications et sites d'autres entreprises,
+            et nous demandons à Google uniquement des publicités non personnalisées, avec les réglages destinés aux jeunes utilisateurs (voir plus haut).
+            Google traite néanmoins les données techniques décrites dans cette politique pour afficher et mesurer les publicités, selon ses propres règles :
+            <a href="https://policies.google.com/technologies/ads?hl=fr" target="_blank">policies.google.com/technologies/ads</a>.
+        </p>
 
         <p><strong>Sur iOS :</strong></p>
         <ol>
-            <li>Ouvrez <strong>Réglages</strong> &gt; <strong>Confidentialité</strong> &gt; <strong>Publicité</strong></li>
-            <li>Activez <strong>Suivi publicitaire limité</strong></li>
+            <li>Ouvrez <strong>Réglages</strong> &gt; <strong>Confidentialité et sécurité</strong> &gt; <strong>Suivi</strong></li>
+            <li>Vous pouvez y désactiver <strong>Autoriser les demandes de suivi des apps</strong> pour toutes les applications</li>
         </ol>
 
         <p><strong>Sur Android :</strong></p>
         <ol>
             <li>Ouvrez <strong>Paramètres</strong> &gt; <strong>Google</strong> &gt; <strong>Annonces</strong></li>
-            <li>Activez <strong>Désactiver la personnalisation des annonces</strong></li>
+            <li>Vous pouvez y supprimer l'identifiant publicitaire de votre appareil</li>
         </ol>
 
         <div class="highlight">
             <p><strong><span class="emoji">⭐</span>Ou passez à Premium :</strong> Aucune publicité ne sera affichée.</p>
         </div>
+
+        <h2>Durée de conservation</h2>
+        <ul>
+            <li>Les données de ton compte, ta progression, tes amis, tes récompenses et ta photo sont conservées <strong>tant que ton compte existe</strong></li>
+            <li>Elles sont <strong>supprimées de nos serveurs</strong> lorsque tu supprimes ton compte (voir ci-dessous)</li>
+            <li>Une récompense de vidéo doit être utilisée rapidement (en général dans les 30 minutes) et l'ouverture d'une leçon Premium dure 24 heures ; l'historique de ces récompenses reste lié à ton compte jusqu'à sa suppression</li>
+            <li>Les données traitées par Google, Firebase, Sentry, RevenueCat et Apple sont conservées selon leurs propres règles</li>
+        </ul>
 
         <h2>Vos droits (RGPD)</h2>
 
@@ -319,7 +426,7 @@
                 </tr>
                 <tr>
                     <td><strong>Droit de rectification</strong></td>
-                    <td>Corriger vos données inexactes ou incomplètes</td>
+                    <td>Corriger vos données inexactes ou incomplètes (tu peux aussi modifier ton profil dans l'application)</td>
                 </tr>
                 <tr>
                     <td><strong>Droit à l'effacement</strong></td>
@@ -337,16 +444,21 @@
         </table>
 
         <h3>Comment exercer vos droits</h3>
-        <p>Pour exercer vos droits, contactez-nous par e-mail. Nous répondrons dans un délai de <strong>30 jours</strong>.</p>
+        <p>Pour exercer vos droits, contactez-nous par e-mail (voir « Contact »). Les parents peuvent aussi nous écrire pour leur enfant. Nous répondrons dans un délai de <strong>30 jours</strong>.</p>
 
         <h3>Suppression de compte</h3>
-        <p>Pour supprimer votre compte et toutes vos données :</p>
+        <p>Pour supprimer ton compte et toutes tes données :</p>
         <ol>
-            <li>Ouvrez l'application RéviZON</li>
-            <li>Allez dans <strong>Profil</strong> &gt; <strong>Paramètres</strong></li>
-            <li>Sélectionnez <strong>Supprimer mon compte</strong></li>
-            <li>Confirmez la suppression</li>
+            <li>Ouvre l'application RéviZON</li>
+            <li>Va dans l'onglet <strong>Moi</strong> &gt; <strong>Paramètres</strong></li>
+            <li>Sélectionne <strong>Supprimer mon compte</strong></li>
+            <li>Confirme la suppression (pour ta sécurité, il peut t'être demandé de te reconnecter juste avant)</li>
         </ol>
+
+        <p>
+            La suppression efface ton compte, ton profil, ta photo, ta progression, tes résultats, tes amis et tes récompenses de nos serveurs.
+            Ton achat Premium reste associé à ton compte Apple ou Google : il n'est pas remboursé par la suppression du compte.
+        </p>
 
         <div class="warning-box">
             <p><strong><span class="emoji">⚠️</span>Attention :</strong> Cette action est irréversible. Toutes vos données (progression, résultats, badges) seront définitivement supprimées.</p>
@@ -358,14 +470,23 @@
         <ul>
             <li><strong><span class="emoji">🔒</span>Chiffrement</strong> : Toutes les données sont chiffrées en transit (HTTPS/TLS)</li>
             <li><strong><span class="emoji">🔐</span>Authentification sécurisée</strong> : Mots de passe hachés et salés via Supabase</li>
-            <li><strong><span class="emoji">🛡️</span>Serveurs sécurisés</strong> : Infrastructure conforme aux normes de sécurité</li>
+            <li><strong><span class="emoji">🛡️</span>Accès contrôlé</strong> : Chaque élève ne peut modifier que ses propres données ; les autres élèves ne voient que ton pseudo, ton avatar ou ta photo, ta classe et, dans le classement, tes statistiques de révision</li>
             <li><strong><span class="emoji">👥</span>Accès limité</strong> : Seules les personnes autorisées ont accès aux données</li>
         </ul>
 
         <h2>Protection des mineurs</h2>
         <p>
-            RéviZON est destiné aux élèves de 3ème (généralement 14-15 ans). Nous ne collectons pas sciemment de données d'enfants de moins de 13 ans.
-            Si nous découvrons qu'un enfant de moins de 13 ans nous a fourni des informations personnelles, nous supprimerons immédiatement ces informations.
+            RéviZON est destiné aux collégiens, généralement âgés de 11 à 15 ans. C'est pourquoi :
+        </p>
+        <ul>
+            <li>nous demandons uniquement des publicités non personnalisées, adaptées à tous les publics, et signalées à Google comme destinées à un public jeune</li>
+            <li>nous ne demandons pas l'autorisation de suivi publicitaire</li>
+            <li>il n'y a pas de messagerie entre élèves, et chaque élève peut bloquer un autre élève</li>
+            <li>sur iPhone, nous ne transmettons pas l'identifiant du compte à notre outil de statistiques</li>
+        </ul>
+        <p>
+            Si tu as moins de 15 ans, parles-en avec tes parents avant de créer ton compte. Les parents qui souhaitent obtenir,
+            corriger ou supprimer les données de leur enfant peuvent nous contacter.
         </p>
 
         <h2>Résumé simplifié</h2>
@@ -373,15 +494,18 @@
         <div class="info-box">
             <h3>Ce que nous collectons :</h3>
             <ul>
-                <li><span class="emoji">✅</span> E-mail et nom d'utilisateur (pour votre compte)</li>
-                <li><span class="emoji">✅</span> Votre progression dans les leçons et quiz</li>
-                <li><span class="emoji">✅</span> Données publicitaires (version gratuite uniquement)</li>
+                <li><span class="emoji">✅</span> E-mail, pseudo, classe (et, si tu le souhaites, ton collège et ta photo)</li>
+                <li><span class="emoji">✅</span> Ta progression dans les leçons, quiz et défis</li>
+                <li><span class="emoji">✅</span> Ton achat Premium (vérifié avec RevenueCat)</li>
+                <li><span class="emoji">✅</span> Des statistiques d'utilisation et des rapports d'erreurs (Firebase, Sentry)</li>
+                <li><span class="emoji">✅</span> Données publicitaires techniques via Google (version gratuite uniquement)</li>
             </ul>
 
             <h3>Ce que nous ne faisons PAS :</h3>
             <ul>
                 <li><span class="emoji">❌</span> Vendre vos données</li>
-                <li><span class="emoji">❌</span> Partager vos informations personnelles sans consentement</li>
+                <li><span class="emoji">❌</span> Demander des publicités personnalisées</li>
+                <li><span class="emoji">❌</span> Demander l'autorisation de te suivre</li>
                 <li><span class="emoji">❌</span> Collecter des données bancaires (géré par Apple/Google)</li>
                 <li><span class="emoji">❌</span> Afficher des pubs aux utilisateurs Premium</li>
             </ul>
@@ -390,8 +514,7 @@
             <ul>
                 <li><span class="emoji">👁️</span> Accéder à vos données</li>
                 <li><span class="emoji">✏️</span> Corriger vos données</li>
-                <li><span class="emoji">🗑️</span> Supprimer votre compte</li>
-                <li><span class="emoji">🚫</span> Refuser les publicités personnalisées</li>
+                <li><span class="emoji">🗑️</span> Supprimer votre compte depuis l'application</li>
                 <li><span class="emoji">⭐</span> Passer à Premium = Aucune publicité</li>
             </ul>
         </div>
@@ -399,12 +522,12 @@
         <div class="contact-box">
             <h2>Contact</h2>
             <p>Pour toute question concernant cette politique ou vos données personnelles :</p>
-            <p><a href="mailto:contact@revizon.app">contact@revizon.app</a></p>
+            <p><a href="mailto:revizon.contact@gmail.com">revizon.contact@gmail.com</a></p>
             <p style="margin-top: 20px; font-size: 0.9em;">Réponse sous 72 heures ouvrées</p>
         </div>
 
-        <h2>Conformité</h2>
-        <p>Cette politique de confidentialité est conforme à :</p>
+        <h2>Références</h2>
+        <p>Cette politique de confidentialité a été rédigée en tenant compte de :</p>
         <ul>
             <li><strong>RGPD</strong> (Règlement Général sur la Protection des Données - UE)</li>
             <li><strong>Loi Informatique et Libertés</strong> (France)</li>
