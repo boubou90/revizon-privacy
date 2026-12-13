@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - RéviZON</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2563EB;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .date {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #1E40AF;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2563EB;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #1E40AF;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background: #FEF3C7;
+            padding: 20px;
+            border-left: 4px solid #F59E0B;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .info-box {
+            background: #DBEAFE;
+            padding: 20px;
+            border-left: 4px solid #2563EB;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .warning-box {
+            background: #FEE2E2;
+            padding: 20px;
+            border-left: 4px solid #DC2626;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #2563EB;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f5f5f5;
+        }
+
+        .contact-box {
+            background: #10B981;
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .contact-box h2 {
+            color: white;
+            border: none;
+            margin-top: 0;
+        }
+
+        .contact-box a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 1.2em;
+        }
+
+        .emoji {
+            font-size: 1.3em;
+            margin-right: 5px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #ddd;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            th, td {
+                padding: 8px 6px;
+                overflow-wrap: anywhere;
+                hyphens: auto;
+            }
+
+            a {
+                overflow-wrap: anywhere;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Privacy Policy - RéviZON</h1>
+        <p class="date">Last updated: December 13, 2026</p>
+        <p><a href="./">Version française</a> — the French version is the reference version of this policy.</p>
+
+        <h2>Introduction</h2>
+        <p>
+            RéviZON ("we", "our" or "the app") is an educational mobile app for middle-school students in France
+            (from 6ème to 3ème, roughly ages 11 to 15), and in particular for students preparing for the Brevet exam.
+            We are committed to protecting the privacy of our users.
+        </p>
+        <p>
+            This privacy policy explains what information we collect, why, who it is shared with,
+            and what rights you have over your personal data. It is written for students as well as for their parents.
+        </p>
+
+        <h3>Who publishes RéviZON?</h3>
+        <p>
+            RéviZON is published individually by its developer. For any question about this policy
+            or about your data, you can write to the app's contact address:
+            <a href="mailto:revizon.contact@gmail.com">revizon.contact@gmail.com</a>.
+        </p>
+
+        <div class="info-box">
+            <p><strong><span class="emoji">👪</span>For parents:</strong> if your child uses RéviZON, you can contact us at any time
+            with any question about their data or to exercise their rights (see "Your rights" and "Contact").</p>
+        </div>
+
+        <h2>Information we collect</h2>
+
+        <h3>1. Account information</h3>
+        <p>When you create your account, we collect:</p>
+        <ul>
+            <li><strong>Email address</strong> (required): to sign you in and recover your account</li>
+            <li><strong>Password</strong> (if you create an account with your email): stored securely and encrypted through Supabase; we do not know it</li>
+            <li><strong>Sign in with Google or Apple</strong> (if you choose this option): we receive your email address and, depending on what you agree to share, your name</li>
+            <li><strong>First name or username</strong> (required): to personalise your experience. It is visible to other students (friends, leaderboard)</li>
+            <li><strong>User ID</strong>: a technical number automatically assigned to your account</li>
+            <li><strong>Class</strong> (required, from 6ème to 3ème): to offer you the right curriculum</li>
+            <li><strong>School</strong> (optional)</li>
+            <li><strong>Avatar or profile photo</strong> (optional): you can choose an avatar or add a photo. The camera is only used if you decide to take a photo. Your photo is visible to other students</li>
+        </ul>
+
+        <h3>2. Progress information</h3>
+        <p>To follow your learning, we collect:</p>
+        <ul>
+            <li>Lessons viewed and completed</li>
+            <li>Quiz results and scores</li>
+            <li>Study sessions (date and duration)</li>
+            <li>Daily challenges and their scores</li>
+            <li>Experience points, level, day streak, badges and rewards earned</li>
+            <li>Your goals, your study calendar and the time of your reminders (reminders are notifications created on your phone)</li>
+        </ul>
+
+        <h3>3. Friends and leaderboard</h3>
+        <p>If you use the social features:</p>
+        <ul>
+            <li>Other students can find you by your username and see your <strong>username</strong>, your <strong>avatar or photo</strong> and your <strong>class</strong></li>
+            <li>In the <strong>leaderboard</strong>, other students also see your day streak, the number of lessons and quizzes you completed and your badges</li>
+            <li>We record your friend requests, your friends list and the students you have blocked</li>
+            <li>There is no messaging between students</li>
+        </ul>
+
+        <h3>4. Payment information</h3>
+        <div class="info-box">
+            <p><strong><span class="emoji">🔒</span>Important:</strong> Payments are processed by the <strong>Apple App Store</strong> (iOS) or the <strong>Google Play Store</strong> (Android).
+            We <strong>NEVER</strong> collect your banking information directly.</p>
+        </div>
+        <p>
+            RéviZON Premium is a <strong>one-time purchase</strong> (not a subscription). To check your Premium access on all your devices,
+            we use <strong>RevenueCat</strong>, which receives your account's technical ID and your purchase history
+            (product, date, store). We also record on our servers whether your account has access to Premium.
+        </p>
+
+        <h3>5. Advertising information (free version only)</h3>
+        <p>For users of the free version, we show ads with <strong>Google AdMob</strong> (Google Mobile Ads). Google may collect:</p>
+        <ul>
+            <li><strong>IP address</strong>, which reveals your approximate location (country, region), never your precise position</li>
+            <li><strong>Device type</strong>, operating system version and other technical information</li>
+            <li><strong>Technical identifiers</strong> linked to the device or the app, used by Google's SDK</li>
+            <li><strong>Interactions with ads</strong> (impressions, clicks, videos watched)</li>
+            <li><strong>Diagnostic and performance data</strong> about the ads</li>
+        </ul>
+
+        <p>We have configured ads to protect young users:</p>
+        <ul>
+            <li>We ask Google for <strong>non-personalised ads</strong>, meaning ads that are not based on your profile or behaviour</li>
+            <li>All our ad requests are flagged to Google as intended for a <strong>young audience</strong> (child-directed treatment and users under the age of consent)</li>
+            <li>Ads are limited to content suitable for <strong>all audiences</strong></li>
+            <li>On iPhone, RéviZON does <strong>not</strong> ask for permission to track you: your iPhone's advertising identifier (IDFA) is therefore not accessible to us. On Android, the app does not have permission to access the advertising identifier</li>
+            <li>We use <strong>Google UMP</strong> (User Messaging Platform) to manage privacy choices related to ads. Because our users are flagged as being under the age of consent, no ad consent form is shown to them</li>
+        </ul>
+
+        <p><strong>Rewarded videos:</strong> in the free version, you can choose to watch a video to get a reward
+        (for example a second chance at the daily challenge or unlocking a Premium lesson for 24 hours). In that case:</p>
+        <ul>
+            <li>we send Google your <strong>account's technical ID</strong> and a <strong>request number</strong>, so that Google can confirm directly to our servers that the video was watched (never your email or your name)</li>
+            <li>we record the reward: its type, its date, the video reference and the transaction number provided by Google</li>
+        </ul>
+
+        <p><strong>Reporting an ad:</strong> if you report an ad from the app, we record the ad format, the reason,
+        your comment (optional), the platform and the app version.</p>
+
+        <div class="highlight">
+            <p><strong><span class="emoji">⭐</span>Important note:</strong> Premium users see no ads: Google's advertising service is not started for their account, and this advertising data is not collected for them.</p>
+        </div>
+
+        <h3>6. Analytics and diagnostics</h3>
+        <p>To understand how the app is used and to fix problems, we use:</p>
+        <ul>
+            <li><strong>Firebase Analytics</strong> (Google): usage events (screens opened, start and end of a lesson or quiz with the subject and score, visits to the Premium screen and purchase steps), with a technical ID of the app installation and information about the device.
+                On iPhone, we do <strong>not</strong> send your account ID to Firebase, and collection of the device identifier (IDFV) is disabled. On Android, your account's technical ID is sent to Firebase</li>
+            <li><strong>Sentry</strong>: error and crash reports (error message, app version, device model and system). Personal information is removed before sending and the device name is not sent. We use neither Sentry's session recording nor its performance monitoring</li>
+        </ul>
+
+        <h3>7. Sharing to Snapchat (optional)</h3>
+        <p>
+            If you use the "Snapchat" button, we only record <strong>the date on which you stated that you are 13 or older</strong>,
+            on your account, so that we do not ask you again. If you answer that you are under 13, this answer stays
+            <strong>only on your phone</strong>, for this account, and the Snapchat button is no longer offered.
+            <strong>We never ask for your date of birth or your age.</strong>
+            See also <a href="#sharing-snapchat">Sharing to Snapchat</a>.
+        </p>
+
+        <h2>How we use your information</h2>
+
+        <h3>To provide our services</h3>
+        <ul>
+            <li>Create and manage your account</li>
+            <li>Save your progress and results</li>
+            <li>Personalise your learning experience (class, goals, reviews)</li>
+            <li>Sync your data across your devices</li>
+            <li>Run the friends and leaderboard features</li>
+            <li>Check your Premium access</li>
+            <li>Grant the rewards for the videos you chose to watch</li>
+        </ul>
+
+        <h3>To improve the app</h3>
+        <ul>
+            <li>Analyse usage to improve features</li>
+            <li>Identify and fix bugs</li>
+            <li>Develop new educational features</li>
+            <li>Optimise the app's performance</li>
+        </ul>
+
+        <h3>For free users only</h3>
+        <ul>
+            <li>Show non-personalised ads through Google AdMob</li>
+            <li>Measure ad impressions</li>
+            <li>Generate revenue to keep the app free</li>
+        </ul>
+
+        <h2>Sharing your information</h2>
+
+        <h3>Third-party services we use</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Service</th>
+                    <th>Purpose</th>
+                    <th>Data shared</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Supabase</strong></td>
+                    <td>Database hosting, authentication and photo storage</td>
+                    <td>Account data, profile photo, progress, friends, Premium status, rewards</td>
+                </tr>
+                <tr>
+                    <td><strong>Google AdMob and UMP</strong></td>
+                    <td>Ads and privacy choices (free version only)</td>
+                    <td>IP address, technical information, technical identifiers, interactions with ads; for rewarded videos: the account's technical ID</td>
+                </tr>
+                <tr>
+                    <td><strong>Firebase Analytics</strong> (Google)</td>
+                    <td>Usage statistics</td>
+                    <td>Usage events, device information; account ID on Android only</td>
+                </tr>
+                <tr>
+                    <td><strong>Sentry</strong></td>
+                    <td>Error and crash reports</td>
+                    <td>Technical information about the error and the device</td>
+                </tr>
+                <tr>
+                    <td><strong>RevenueCat</strong></td>
+                    <td>Premium purchase verification</td>
+                    <td>Account's technical ID, purchase history</td>
+                </tr>
+                <tr>
+                    <td><strong>Apple</strong></td>
+                    <td>Payment (iOS) and "Sign in with Apple"</td>
+                    <td>Transaction information; email and name if you use Sign in with Apple</td>
+                </tr>
+                <tr>
+                    <td><strong>Google</strong></td>
+                    <td>Payment (Android) and "Sign in with Google"</td>
+                    <td>Transaction information; email and name if you use Sign in with Google</td>
+                </tr>
+                <tr>
+                    <td><strong>Snap Inc.</strong> (Snapchat) — Creative Kit Lite</td>
+                    <td>Sending a progress card to Snapchat, only when the student taps the "Snapchat" button (students in 4ème and 3ème who confirmed their class and stated they are 13 or older)</td>
+                    <td>The card image, and technical information about the app: RéviZON's public identifier at Snap, the name "RevizON", the technical file name of the image. No RéviZON account identifier, no answer to the age question</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3 id="sharing-snapchat">Sharing to Snapchat</h3>
+        <ul>
+            <li><strong>You decide.</strong> Sharing to Snapchat only happens if you tap the "Snapchat" button in the share preview.
+                RéviZON never posts anything automatically, on Snapchat or anywhere else.</li>
+            <li><strong>Who can use it?</strong> The button is only offered to accounts whose class (4ème or 3ème) was confirmed by the student,
+                and who stated that they are 13 or older, the minimum age to use Snapchat. This answer is the student's own statement:
+                it is not an age verification.</li>
+            <li><strong>What is recorded:</strong> for a "yes", only the date of that answer, on your account;
+                for a "no", a simple flag on your phone, for this account. No date of birth and no age.</li>
+            <li><strong>What is sent to Snapchat:</strong> an image created on your phone by RéviZON, in its "no logo" version.
+                It may contain study information (for example your day streak, the number of lessons completed, a quiz score
+                and its subject, a daily challenge score, the countdown to the Brevet exam, or a RéviZON question), but
+                <strong>never your first name, username, photo, email address, school or any personal identifier</strong>.
+                It contains <strong>no link and no caption</strong>. The app passes this image to the Snapchat app on your phone
+                using Snap's Creative Kit Lite service, together with technical information about RéviZON (its public identifier at Snap,
+                its name and the technical file name). On iPhone, the image goes through the phone's clipboard, for at most 5 minutes.</li>
+            <li><strong>In Snapchat:</strong> the card opens in Snapchat's preview screen. You can edit it, send it or give up:
+                nothing is posted until you decide so in Snapchat. RéviZON receives no information about what you do with it.
+                From then on, your use of Snapchat is governed by
+                <a href="https://www.snap.com/privacy/privacy-policy" target="_blank">Snap's Privacy Policy</a>.</li>
+            <li><strong>Always possible without Snapchat:</strong> the "Partager" button (the phone's regular share sheet) remains available to every student.</li>
+        </ul>
+
+        <div class="warning-box">
+            <p><strong><span class="emoji">🚫</span>We NEVER sell your data</strong></p>
+            <p>We do not sell, rent or trade your personal data to third parties for commercial purposes.</p>
+        </div>
+
+        <h2>Advertising and tracking</h2>
+
+        <p>
+            RéviZON does not ask for permission to track you across other companies' apps and websites,
+            and we only ask Google for non-personalised ads, with the settings intended for young users (see above).
+            Google nevertheless processes the technical data described in this policy to show and measure ads, under its own rules:
+            <a href="https://policies.google.com/technologies/ads?hl=en" target="_blank">policies.google.com/technologies/ads</a>.
+        </p>
+
+        <p><strong>On iOS:</strong></p>
+        <ol>
+            <li>Open <strong>Settings</strong> &gt; <strong>Privacy &amp; Security</strong> &gt; <strong>Tracking</strong></li>
+            <li>There you can turn off <strong>Allow Apps to Request to Track</strong> for all apps</li>
+        </ol>
+
+        <p><strong>On Android:</strong></p>
+        <ol>
+            <li>Open <strong>Settings</strong> &gt; <strong>Google</strong> &gt; <strong>Ads</strong></li>
+            <li>There you can delete your device's advertising ID</li>
+        </ol>
+
+        <div class="highlight">
+            <p><strong><span class="emoji">⭐</span>Or go Premium:</strong> No ads will be shown.</p>
+        </div>
+
+        <h2>Data retention</h2>
+        <ul>
+            <li>Your account data, progress, friends, rewards and photo are kept <strong>as long as your account exists</strong></li>
+            <li>They are <strong>deleted from our servers</strong> when you delete your account (see below)</li>
+            <li>A video reward must be used quickly (generally within 30 minutes) and unlocking a Premium lesson lasts 24 hours; the history of these rewards stays linked to your account until it is deleted</li>
+            <li>Data processed by Google, Firebase, Sentry, RevenueCat and Apple is kept according to their own rules</li>
+        </ul>
+
+        <h2>Your rights (GDPR)</h2>
+
+        <p>Under the General Data Protection Regulation (GDPR), you have the following rights:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Right</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Right of access</strong></td>
+                    <td>Request a copy of all your personal data</td>
+                </tr>
+                <tr>
+                    <td><strong>Right to rectification</strong></td>
+                    <td>Correct inaccurate or incomplete data (you can also edit your profile in the app)</td>
+                </tr>
+                <tr>
+                    <td><strong>Right to erasure</strong></td>
+                    <td>Request the deletion of all your data</td>
+                </tr>
+                <tr>
+                    <td><strong>Right to data portability</strong></td>
+                    <td>Receive your data in a readable format</td>
+                </tr>
+                <tr>
+                    <td><strong>Right to object</strong></td>
+                    <td>Object to the processing of your data</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>How to exercise your rights</h3>
+        <p>To exercise your rights, contact us by email (see "Contact"). Parents can also write to us on behalf of their child. We will reply within <strong>30 days</strong>.</p>
+
+        <h3>Account deletion</h3>
+        <p>To delete your account and all your data:</p>
+        <ol>
+            <li>Open the RéviZON app</li>
+            <li>Go to the <strong>Moi</strong> (Me) tab &gt; <strong>Paramètres</strong> (Settings)</li>
+            <li>Select <strong>Supprimer mon compte</strong> (Delete my account)</li>
+            <li>Confirm the deletion (for your security, you may be asked to sign in again just before)</li>
+        </ol>
+
+        <p>
+            Deletion erases your account, profile, photo, progress, results, friends and rewards from our servers.
+            Your Premium purchase remains linked to your Apple or Google account: it is not refunded when you delete your account.
+        </p>
+
+        <div class="warning-box">
+            <p><strong><span class="emoji">⚠️</span>Warning:</strong> This action cannot be undone. All your data (progress, results, badges) will be permanently deleted.</p>
+        </div>
+
+        <h2>Security of your data</h2>
+
+        <p>We take the security of your data very seriously:</p>
+        <ul>
+            <li><strong><span class="emoji">🔒</span>Encryption</strong>: All data is encrypted in transit (HTTPS/TLS)</li>
+            <li><strong><span class="emoji">🔐</span>Secure authentication</strong>: Passwords hashed and salted through Supabase</li>
+            <li><strong><span class="emoji">🛡️</span>Controlled access</strong>: Each student can only change their own data; other students only see your username, your avatar or photo, your class and, in the leaderboard, your study statistics</li>
+            <li><strong><span class="emoji">👥</span>Limited access</strong>: Only authorised people have access to the data</li>
+        </ul>
+
+        <h2>Protection of minors</h2>
+        <p>
+            RéviZON is intended for middle-school students, generally aged 11 to 15. That is why:
+        </p>
+        <ul>
+            <li>we only request non-personalised ads, suitable for all audiences, and flagged to Google as intended for a young audience</li>
+            <li>we do not ask for permission to track for advertising</li>
+            <li>there is no messaging between students, and each student can block another student</li>
+            <li>on iPhone, we do not send the account ID to our analytics tool</li>
+            <li>sharing to Snapchat is only offered to students in 4ème and 3ème who confirmed their class and stated they are 13 or older;
+                no date of birth is asked, and no account data is sent to Snapchat</li>
+        </ul>
+        <p>
+            If you are under 15, talk to your parents before creating your account. Parents who wish to obtain,
+            correct or delete their child's data can contact us.
+        </p>
+
+        <h2>Simplified summary</h2>
+
+        <div class="info-box">
+            <h3>What we collect:</h3>
+            <ul>
+                <li><span class="emoji">✅</span> Email, username, class (and, if you wish, your school and your photo)</li>
+                <li><span class="emoji">✅</span> Your progress in lessons, quizzes and challenges</li>
+                <li><span class="emoji">✅</span> Your Premium purchase (verified with RevenueCat)</li>
+                <li><span class="emoji">✅</span> Usage statistics and error reports (Firebase, Sentry)</li>
+                <li><span class="emoji">✅</span> Technical advertising data through Google (free version only)</li>
+                <li><span class="emoji">✅</span> If you share to Snapchat: only the date of your "13 or older" answer (never your date of birth)</li>
+            </ul>
+
+            <h3>What we do NOT do:</h3>
+            <ul>
+                <li><span class="emoji">❌</span> Sell your data</li>
+                <li><span class="emoji">❌</span> Request personalised ads</li>
+                <li><span class="emoji">❌</span> Ask for permission to track you</li>
+                <li><span class="emoji">❌</span> Collect banking data (handled by Apple/Google)</li>
+                <li><span class="emoji">❌</span> Show ads to Premium users</li>
+            </ul>
+
+            <h3>Your rights:</h3>
+            <ul>
+                <li><span class="emoji">👁️</span> Access your data</li>
+                <li><span class="emoji">✏️</span> Correct your data</li>
+                <li><span class="emoji">🗑️</span> Delete your account from the app</li>
+                <li><span class="emoji">⭐</span> Go Premium = No ads</li>
+            </ul>
+        </div>
+
+        <div class="contact-box">
+            <h2>Contact</h2>
+            <p>For any question about this policy or your personal data:</p>
+            <p><a href="mailto:revizon.contact@gmail.com">revizon.contact@gmail.com</a></p>
+            <p style="margin-top: 20px; font-size: 0.9em;">Reply within 72 business hours</p>
+        </div>
+
+        <h2>References</h2>
+        <p>This privacy policy was written taking into account:</p>
+        <ul>
+            <li><strong>GDPR</strong> (General Data Protection Regulation - EU)</li>
+            <li><strong>French Data Protection Act</strong> (Loi Informatique et Libertés, France)</li>
+            <li><strong>Google Play Store and Apple App Store guidelines</strong></li>
+            <li><strong>Google AdMob policies</strong></li>
+            <li><strong>Snap Inc. Privacy Policy</strong>:
+                <a href="https://www.snap.com/privacy/privacy-policy" target="_blank">www.snap.com/privacy/privacy-policy</a></li>
+        </ul>
+
+        <div class="footer">
+            <p><strong>RéviZON - Educational app for success at the Brevet</strong></p>
+            <p>© 2026 RéviZON. All rights reserved.</p>
+            <p style="margin-top: 15px;">
+                <strong>Complaints:</strong> French data protection authority (Commission Nationale de l'Informatique et des Libertés, CNIL) -
+                <a href="https://www.cnil.fr" target="_blank">www.cnil.fr</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
